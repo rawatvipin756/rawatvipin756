@@ -1,36 +1,40 @@
-# Hey there 👋 I'm Vipin 
+# Hey there 👋, I'm Vipin Singh Rawat
 
-Frontend Developer in progress 🚀  
-Currently learning full stack development and building projects.
+### 🚀 MERN Stack Developer in Progress | C++ | DSA
 
-### What I'm working on:
-- Portfolio Website
-- To-Do App
-- React Projects
-- Backend APIs
+I'm a Computer Science student passionate about building full-stack web applications and solving problems through code. Currently, I'm strengthening my skills in the MERN stack, practicing Data Structures and Algorithms, and building real-world projects.
 
-### Tech I use:
-HTML | CSS | JavaScript | React | Git | GitHub 
+### 🔥 What I'm Working On
+- 🌐 Building full-stack web applications using the MERN stack
+- ⚛️ Improving my React.js and frontend development skills
+- 🛠️ Learning backend development with Node.js and Express.js
+- 🗄️ Working with MongoDB and REST APIs
+- 💻 Practicing DSA in C++ on LeetCode
 
-### 2026 Goals:
-✔ Build strong projects  
-✔ Learn backend properly  
-✔ Contribute to open source  
-✔ Get internship/job opportunities
+### 🛠️ Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, React.js, Bootstrap, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Programming:** C++
+- **Tools:** Git, GitHub, VS Code, Postman
 
-Thanks for visiting my profile ⭐
+### 🎯 My 2026 Goals
+- ✅ Build impactful full-stack projects
+- 📚 Strengthen DSA and problem-solving skills
+- 🚀 Master the MERN stack
+- 🌍 Start contributing to open-source projects
+- 💼 Secure a software development internship
 
-<!--
-**rawatvipin756/rawatvipin756** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Coding & Development
+- 💡 Consistently solving problems on LeetCode
+- 🔨 Building projects to improve my development skills
+- 📈 Learning something new every day
 
-Here are some ideas to get you started:
+### 🤝 Let's Connect
+- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/vipin-singh-rawat-287243378/)
+- 💻 **GitHub:** [@rawatvipin756](https://github.com/rawatvipin756)
+- 🧩 **LeetCode:** [View my profile](https://leetcode.com/u/__vipin_s_rawat_/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
