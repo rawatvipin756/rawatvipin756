@@ -84,7 +84,7 @@
   </a>
 </p>
 
-📧 Email: Add your professional email here.
+📧 Email: rawatvipin756@gmail.com
 
 ---
 
